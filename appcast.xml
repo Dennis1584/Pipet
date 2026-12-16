@@ -6,18 +6,18 @@
     <description>Updates voor Pipet</description>
     <language>nl</language>
     <item>
-      <title>Pipet 1.2</title>
-      <pubDate>Wed, 16 Dec 2026 11:15:05 GMT</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <title>Pipet 1.3</title>
+      <pubDate>Wed, 16 Dec 2026 15:07:50 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>Pipet 1.2</h2>
+      <description><![CDATA[<h2>Pipet 1.3</h2>
 <ul>
-<li>Pipet werkt zichzelf voortaan bij: bij een nieuwe versie zie je een stip op de druppel in de menubalk en installeer je met één klik.</li>
-<li>Zoek zelf naar updates via rechtsklik op het icoon of in de instellingen.</li>
+<li>Nieuw: meet de kleur van echte objecten met je camera. Klik op het camera-icoon in het menubalk-venster, houd iets voor de camera en druk op Spatie.</li>
+<li>Stel met W de witbalans in op een vel wit papier voor zuiverdere kleuren.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Pipet/main/Pipet-1.2.zip" length="1763333" type="application/octet-stream" sparkle:edSignature="1wmwsa2OGQcoYXVL9DQSWCszrdtNTT6Vo9fSmZJIi+0niIRSsPwePEQKd3m7RBqkb0j/cHxhcjj3HP3cu2/2Dw=="/>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Pipet/main/Pipet-1.3.zip" length="1824472" type="application/octet-stream" sparkle:edSignature="NbeG0TP+lzsc4AuqhIRruQoz+nAs8YFDDTeLaOdBmDrl1fSnAPqwSyKGQTNGy3oSOE8oec1fxbbddiMzEv/uDw=="/>
     </item>
   </channel>
 </rss>
