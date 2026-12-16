@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Pipet</title>
+    <link>https://github.com/Dennis1584/Pipet</link>
+    <description>Updates voor Pipet</description>
+    <language>nl</language>
+    <item>
+      <title>Pipet 1.2</title>
+      <pubDate>Wed, 16 Dec 2026 11:15:05 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Pipet 1.2</h2>
+<ul>
+<li>Pipet werkt zichzelf voortaan bij: bij een nieuwe versie zie je een stip op de druppel in de menubalk en installeer je met één klik.</li>
+<li>Zoek zelf naar updates via rechtsklik op het icoon of in de instellingen.</li>
+</ul>
+]]></description>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Pipet/main/Pipet-1.2.zip" length="1763333" type="application/octet-stream" sparkle:edSignature="1wmwsa2OGQcoYXVL9DQSWCszrdtNTT6Vo9fSmZJIi+0niIRSsPwePEQKd3m7RBqkb0j/cHxhcjj3HP3cu2/2Dw=="/>
+    </item>
+  </channel>
+</rss>
